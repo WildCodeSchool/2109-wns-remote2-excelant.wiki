@@ -20,3 +20,4 @@ project_root/
   |_ web-client
      |_ src/
 ```
+The `server/` directory holds the API, and the `web-client/` directory holds the react application.
