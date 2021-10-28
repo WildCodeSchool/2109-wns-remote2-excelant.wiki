@@ -1,10 +1,11 @@
-# Dependencies used
-
+# Dependencies
 - React.js
 - Typescript
 - GraphQl
-- MongoDB
-- Mongoose
 - Apollo(client and server)
 - MaterilUi
 - Tailwind ?
+
+# Database
+- MongoDB
+
