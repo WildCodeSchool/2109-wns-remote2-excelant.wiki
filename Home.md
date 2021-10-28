@@ -9,6 +9,8 @@
 # The project
 ## Structure
 
+This project is bbuild on a mono-repository architecture, as described in the scheme below.
+
 ```
 project_root/
   |_ server/
