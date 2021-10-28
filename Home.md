@@ -10,7 +10,11 @@
 ## Structure
 
 ```
-root
-  |_ server
-  |_ client
+project_root/
+  |_ server/
+  |  |_ src/
+  |  |_ server.ts
+  |
+  |_ web-client
+     |_ src/
 ```
