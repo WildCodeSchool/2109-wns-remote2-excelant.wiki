@@ -23,8 +23,12 @@ project_root/
 The `server/` directory holds the API, and the `web-client/` directory holds the react application.
 
 ```
-### Github rules
+## Github rules
 
+### Branches
 - New branches should be created from branch "dev".
 - There shall be three types of branches : feature (new developments) / fix (bug correction) / support
-- Branches name should be written as is : ex: feature/ ... to be continued
+- Branches name should be written as: ex: {type}/{ticket-number}-{title}
+
+### PR
+- Everyone is assigned to review PR
