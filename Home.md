@@ -22,7 +22,6 @@ project_root/
 ```
 The `server/` directory holds the API, and the `web-client/` directory holds the react application.
 
-```
 
 ## Github rules
 
