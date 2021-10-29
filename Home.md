@@ -26,7 +26,7 @@ The `server/` directory holds the API, and the `web-client/` directory holds the
 ## Github rules
 
 ### Branches
-- New branches should be created from branch "dev".
+- New branches should be pulled from "dev".
 - There shall be three types of branches : feature (new developments) / fix (bug correction) / support
 - Branches name should be written as: ex: {type}/{ticket-number}-{title}
 
