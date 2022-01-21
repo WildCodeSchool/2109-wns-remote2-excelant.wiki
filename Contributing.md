@@ -1,6 +1,12 @@
 ## Setup dev environment
 
 - Clone the repository
+  ```shell
+  $ git clone https://github.com/WildCodeSchool/2109-wns-remote2-excelant.git excelant
+
+  # Go to the newly created directory
+  $ cd excelant
+  ```
 
 - Switch to the right Node version
   ```shell
