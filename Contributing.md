@@ -1,3 +1,18 @@
+## Setup dev environment
+
+- Clone the repository
+
+- Switch to the right Node version
+  ```shell
+  $ nvm use
+  ```
+
+- Launch the dockerized environment
+
+  ```shell
+  $ make start-dev
+  ```
+
 ## Git workflow
 
 - **Get latests changes on dev branch**
